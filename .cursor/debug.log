@@ -1,0 +1,943 @@
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768435841550,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768435841572,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1},"timestamp":1768435841576,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768435841585,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768435841586,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768435841587,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2},"timestamp":1768435841587,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768435841590,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768435841590,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3},"timestamp":1768435841595,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4},"timestamp":1768435841683,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5},"timestamp":1768435842637,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6},"timestamp":1768435842651,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7},"timestamp":1768435842995,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8},"timestamp":1768435845682,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9},"timestamp":1768435846796,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10},"timestamp":1768435846811,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11},"timestamp":1768435849959,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12},"timestamp":1768435850101,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":13},"timestamp":1768435850116,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":14},"timestamp":1768435850136,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":15},"timestamp":1768435850146,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":16},"timestamp":1768435850167,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":17},"timestamp":1768435850181,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":18},"timestamp":1768435850197,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":19},"timestamp":1768435850207,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":20},"timestamp":1768435850220,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":21},"timestamp":1768435850225,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":22},"timestamp":1768435850231,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":23},"timestamp":1768435850239,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":25},"timestamp":1768435850255,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":24},"timestamp":1768435850246,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":26},"timestamp":1768435850266,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":27},"timestamp":1768435850272,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":28},"timestamp":1768435850279,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":29},"timestamp":1768435850288,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":30},"timestamp":1768435850504,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":31},"timestamp":1768435850513,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":32},"timestamp":1768435850535,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":33},"timestamp":1768435850543,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":34},"timestamp":1768435850551,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":35},"timestamp":1768435850554,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":36},"timestamp":1768435851509,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":37},"timestamp":1768435852623,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":38},"timestamp":1768435852722,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":39},"timestamp":1768435852731,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":40},"timestamp":1768435852740,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":41},"timestamp":1768435852758,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":42},"timestamp":1768435852767,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":43},"timestamp":1768435852789,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":44},"timestamp":1768435852808,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":45},"timestamp":1768435852821,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":46},"timestamp":1768435852832,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":47},"timestamp":1768435852844,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":48},"timestamp":1768435852857,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":49},"timestamp":1768435852873,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":50},"timestamp":1768435852954,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":51},"timestamp":1768435852963,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":52},"timestamp":1768435852980,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":53},"timestamp":1768435852988,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":54},"timestamp":1768435853004,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":55},"timestamp":1768435853010,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":56},"timestamp":1768435853018,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":57},"timestamp":1768435853026,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":58},"timestamp":1768435853035,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":59},"timestamp":1768435853042,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":60},"timestamp":1768435853051,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":61},"timestamp":1768435853059,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":62},"timestamp":1768435853091,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":63},"timestamp":1768435853225,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":64},"timestamp":1768435853243,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":65},"timestamp":1768435853250,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":66},"timestamp":1768435853259,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":67},"timestamp":1768435853267,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":68},"timestamp":1768435853275,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":69},"timestamp":1768435853284,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":70},"timestamp":1768435853293,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":71},"timestamp":1768435853301,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":72},"timestamp":1768435853319,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":73},"timestamp":1768435853326,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":74},"timestamp":1768435853342,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":75},"timestamp":1768435853350,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":76},"timestamp":1768435853359,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":77},"timestamp":1768435853376,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":78},"timestamp":1768435853384,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":79},"timestamp":1768435853392,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":80},"timestamp":1768435853401,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":81},"timestamp":1768435853409,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":82},"timestamp":1768435853417,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":83},"timestamp":1768435853425,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":84},"timestamp":1768435853434,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":85},"timestamp":1768435853443,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":86},"timestamp":1768435853450,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":87},"timestamp":1768435853459,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":88},"timestamp":1768435853467,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":89},"timestamp":1768435853475,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":90},"timestamp":1768435853484,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":91},"timestamp":1768435853492,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":92},"timestamp":1768435853500,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":93},"timestamp":1768435853509,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":94},"timestamp":1768435853517,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":95},"timestamp":1768435853534,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":96},"timestamp":1768435853543,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":97},"timestamp":1768435853551,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":98},"timestamp":1768435853575,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":99},"timestamp":1768435853584,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":100},"timestamp":1768435853593,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":101},"timestamp":1768435853609,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":102},"timestamp":1768435853617,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":103},"timestamp":1768435853626,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":104},"timestamp":1768435853634,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":105},"timestamp":1768435853642,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":106},"timestamp":1768435853651,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":107},"timestamp":1768435853659,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":108},"timestamp":1768435853676,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":109},"timestamp":1768435853692,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":110},"timestamp":1768435853700,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":111},"timestamp":1768435853709,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":112},"timestamp":1768435853717,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":113},"timestamp":1768435853725,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":114},"timestamp":1768435853734,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":115},"timestamp":1768435853751,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":116},"timestamp":1768435853964,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":117},"timestamp":1768435853973,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":118},"timestamp":1768435853985,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":119},"timestamp":1768435853992,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":120},"timestamp":1768435854001,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":121},"timestamp":1768435854009,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":122},"timestamp":1768435854025,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":123},"timestamp":1768435854042,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":124},"timestamp":1768435854051,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":125},"timestamp":1768435854059,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":126},"timestamp":1768435854067,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":127},"timestamp":1768435854082,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":128},"timestamp":1768435854092,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":129},"timestamp":1768435854109,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":130},"timestamp":1768435854339,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":131},"timestamp":1768435854423,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":132},"timestamp":1768435854434,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":133},"timestamp":1768435854442,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":134},"timestamp":1768435854450,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":135},"timestamp":1768435854459,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":136},"timestamp":1768435854467,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":137},"timestamp":1768435854475,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":138},"timestamp":1768435854484,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":139},"timestamp":1768435854493,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":140},"timestamp":1768435854500,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":141},"timestamp":1768435854509,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":142},"timestamp":1768435854517,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":143},"timestamp":1768435854525,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":144},"timestamp":1768435854534,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":145},"timestamp":1768435854559,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":146},"timestamp":1768435855917,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":147},"timestamp":1768435855918,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":148},"timestamp":1768435860526,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":149},"timestamp":1768435860650,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":150},"timestamp":1768435860659,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":151},"timestamp":1768435860667,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":152},"timestamp":1768435860684,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":153},"timestamp":1768435860702,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":154},"timestamp":1768435860711,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":155},"timestamp":1768435860725,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":156},"timestamp":1768435860734,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":157},"timestamp":1768435860742,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":158},"timestamp":1768435860759,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":159},"timestamp":1768435860767,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":160},"timestamp":1768435860776,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":161},"timestamp":1768435860786,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":162},"timestamp":1768435860792,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":163},"timestamp":1768435860801,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":164},"timestamp":1768435860809,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":165},"timestamp":1768435860817,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":166},"timestamp":1768435860826,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":167},"timestamp":1768435860834,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":168},"timestamp":1768435860843,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":169},"timestamp":1768435860851,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":170},"timestamp":1768435860862,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":171},"timestamp":1768435860868,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":172},"timestamp":1768435860876,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":173},"timestamp":1768435860884,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":174},"timestamp":1768435860892,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":175},"timestamp":1768435860901,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":176},"timestamp":1768435860912,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":177},"timestamp":1768435860917,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":178},"timestamp":1768435860927,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":179},"timestamp":1768435860934,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":180},"timestamp":1768435860942,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":181},"timestamp":1768435860950,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":182},"timestamp":1768435860959,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":183},"timestamp":1768435860967,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":184},"timestamp":1768435860975,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":185},"timestamp":1768435861092,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":186},"timestamp":1768435861242,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":187},"timestamp":1768435861259,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":188},"timestamp":1768435861275,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":189},"timestamp":1768435861292,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":190},"timestamp":1768435861484,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":191},"timestamp":1768435861492,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":192},"timestamp":1768435861500,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":193},"timestamp":1768435861509,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":194},"timestamp":1768435861517,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":195},"timestamp":1768435861525,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":196},"timestamp":1768435861534,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":197},"timestamp":1768435861544,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":198},"timestamp":1768435861551,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":199},"timestamp":1768435861567,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":200},"timestamp":1768435861576,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":201},"timestamp":1768435861589,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":202},"timestamp":1768435861597,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":203},"timestamp":1768435861605,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":204},"timestamp":1768435861614,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":205},"timestamp":1768435861622,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":206},"timestamp":1768435861738,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":207},"timestamp":1768435861754,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":208},"timestamp":1768435862084,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":209},"timestamp":1768435862086,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":210},"timestamp":1768435863225,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":211},"timestamp":1768435865575,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":212},"timestamp":1768435868744,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":213},"timestamp":1768435868970,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":214},"timestamp":1768435868975,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":215},"timestamp":1768435868984,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":216},"timestamp":1768435868992,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":217},"timestamp":1768435869001,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":218},"timestamp":1768435869009,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":219},"timestamp":1768435869017,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":220},"timestamp":1768435869025,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":221},"timestamp":1768435869034,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":222},"timestamp":1768435869042,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":223},"timestamp":1768435869050,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":224},"timestamp":1768435869060,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":225},"timestamp":1768435869067,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":226},"timestamp":1768435869090,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":227},"timestamp":1768435869110,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":228},"timestamp":1768435869126,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":229},"timestamp":1768435869135,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":230},"timestamp":1768435869143,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":231},"timestamp":1768435869160,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":232},"timestamp":1768435869168,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":233},"timestamp":1768435869185,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":234},"timestamp":1768435869192,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":235},"timestamp":1768435869202,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":236},"timestamp":1768435869209,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":237},"timestamp":1768435869218,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":238},"timestamp":1768435869225,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":239},"timestamp":1768435869234,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":240},"timestamp":1768435869242,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":241},"timestamp":1768435869250,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":242},"timestamp":1768435869259,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":243},"timestamp":1768435869267,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":244},"timestamp":1768435869275,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":245},"timestamp":1768435869284,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":246},"timestamp":1768435869292,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":247},"timestamp":1768435869300,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":248},"timestamp":1768435869309,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":249},"timestamp":1768435869317,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":250},"timestamp":1768435869350,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":251},"timestamp":1768435869525,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":252},"timestamp":1768435869534,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":253},"timestamp":1768435869542,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":254},"timestamp":1768435869551,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":255},"timestamp":1768435869559,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":256},"timestamp":1768435869567,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":257},"timestamp":1768435869576,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":258},"timestamp":1768435869583,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":259},"timestamp":1768435869592,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":260},"timestamp":1768435869600,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":261},"timestamp":1768435869608,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":262},"timestamp":1768435869617,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":263},"timestamp":1768435869625,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":264},"timestamp":1768435869633,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":265},"timestamp":1768435869642,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":266},"timestamp":1768435869650,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":267},"timestamp":1768435869659,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":268},"timestamp":1768435869668,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":269},"timestamp":1768435869675,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":270},"timestamp":1768435869683,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":271},"timestamp":1768435869692,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":272},"timestamp":1768435869700,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":273},"timestamp":1768435869708,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":274},"timestamp":1768435869717,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":275},"timestamp":1768435869725,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":276},"timestamp":1768435869733,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":277},"timestamp":1768435869742,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":278},"timestamp":1768435869750,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":279},"timestamp":1768435869759,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":280},"timestamp":1768435869767,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":281},"timestamp":1768435869775,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":282},"timestamp":1768435869783,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":283},"timestamp":1768435869792,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":284},"timestamp":1768435869800,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":285},"timestamp":1768435869817,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":286},"timestamp":1768435869825,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":287},"timestamp":1768435869833,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":288},"timestamp":1768435869842,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":289},"timestamp":1768435869858,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":290},"timestamp":1768435869867,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":291},"timestamp":1768435869900,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":292},"timestamp":1768435869950,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":293},"timestamp":1768435869959,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":294},"timestamp":1768435869967,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":295},"timestamp":1768435869975,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":296},"timestamp":1768435869988,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":297},"timestamp":1768435869992,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":298},"timestamp":1768435870000,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":299},"timestamp":1768435870012,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":300},"timestamp":1768435870017,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":301},"timestamp":1768435870027,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":302},"timestamp":1768435870051,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":303},"timestamp":1768435870517,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":304},"timestamp":1768435870519,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768435871589,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":305},"timestamp":1768435871590,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768435871594,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768435871594,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":306},"timestamp":1768435877697,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":307},"timestamp":1768435901193,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":308},"timestamp":1768435921222,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":309},"timestamp":1768435923321,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":310},"timestamp":1768435927159,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1},"timestamp":1768436095657,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768436095712,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768436095717,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768436095718,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768436095767,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2},"timestamp":1768436095745,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768436095767,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3},"timestamp":1768436095768,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4},"timestamp":1768436095933,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5},"timestamp":1768436096786,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6},"timestamp":1768436096800,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7},"timestamp":1768436097181,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8},"timestamp":1768436099778,"sessionId":"debug-session","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9},"timestamp":1768436107488,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768436107495,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768436107497,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768436107497,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10},"timestamp":1768436107502,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11},"timestamp":1768436107509,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12},"timestamp":1768436107724,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":13},"timestamp":1768436108539,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":14},"timestamp":1768436108786,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":15},"timestamp":1768436121059,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768436121065,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":16},"timestamp":1768436121088,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768436121068,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768436121068,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":17},"timestamp":1768436121097,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":18},"timestamp":1768436121289,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":19},"timestamp":1768436122144,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":20},"timestamp":1768436122363,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768436125729,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":21},"timestamp":1768436125731,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768436125741,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768436125743,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768459756310,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1},"timestamp":1768459756343,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768459756335,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768459756388,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768459756390,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768459756390,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2},"timestamp":1768459756391,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768459756411,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768459756412,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3},"timestamp":1768459756412,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4},"timestamp":1768459756501,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5},"timestamp":1768459757467,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6},"timestamp":1768459757497,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7},"timestamp":1768459757890,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8},"timestamp":1768459761734,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9},"timestamp":1768459761743,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10},"timestamp":1768459762084,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11},"timestamp":1768459762096,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12},"timestamp":1768459762115,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":13},"timestamp":1768459762124,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":14},"timestamp":1768459762132,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":15},"timestamp":1768459762140,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":16},"timestamp":1768459762182,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":17},"timestamp":1768459762191,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":18},"timestamp":1768459762498,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":19},"timestamp":1768459762508,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":20},"timestamp":1768459762516,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":21},"timestamp":1768459762527,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":22},"timestamp":1768459762533,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":23},"timestamp":1768459762542,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":24},"timestamp":1768459762549,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":25},"timestamp":1768459762558,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":26},"timestamp":1768459762566,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":27},"timestamp":1768459762582,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":28},"timestamp":1768459762590,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":29},"timestamp":1768459762601,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":30},"timestamp":1768459762608,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":31},"timestamp":1768459762616,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":32},"timestamp":1768459762624,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":33},"timestamp":1768459762632,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":34},"timestamp":1768459762641,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":35},"timestamp":1768459762649,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":36},"timestamp":1768459762657,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":37},"timestamp":1768459762666,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":38},"timestamp":1768459762674,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":39},"timestamp":1768459762682,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":40},"timestamp":1768459762692,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":41},"timestamp":1768459762701,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":42},"timestamp":1768459762708,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":43},"timestamp":1768459762733,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":44},"timestamp":1768459762753,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":45},"timestamp":1768459762767,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":46},"timestamp":1768459762777,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":47},"timestamp":1768459762796,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":48},"timestamp":1768459762801,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":49},"timestamp":1768459762838,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":50},"timestamp":1768459762842,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":51},"timestamp":1768459762853,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":52},"timestamp":1768459762859,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":53},"timestamp":1768459762868,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":54},"timestamp":1768459762874,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":55},"timestamp":1768459763582,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":56},"timestamp":1768459763599,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":57},"timestamp":1768459763604,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":58},"timestamp":1768459763620,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":59},"timestamp":1768459763634,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":60},"timestamp":1768459763655,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":61},"timestamp":1768459763670,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":62},"timestamp":1768459763710,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":63},"timestamp":1768459763726,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":64},"timestamp":1768459763745,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":65},"timestamp":1768459763750,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":66},"timestamp":1768459763768,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":67},"timestamp":1768459763779,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":68},"timestamp":1768459763807,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":69},"timestamp":1768459763814,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":70},"timestamp":1768459763828,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":71},"timestamp":1768459763846,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":72},"timestamp":1768459763862,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":73},"timestamp":1768459764228,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":74},"timestamp":1768459764542,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":75},"timestamp":1768459768069,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":76},"timestamp":1768459768305,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":77},"timestamp":1768459770372,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":78},"timestamp":1768459770622,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":79},"timestamp":1768459770642,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":80},"timestamp":1768459770658,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":81},"timestamp":1768459770669,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":82},"timestamp":1768459770686,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":83},"timestamp":1768459770697,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":84},"timestamp":1768459770699,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":85},"timestamp":1768459770709,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":86},"timestamp":1768459770714,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":87},"timestamp":1768459770897,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":88},"timestamp":1768459770911,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":89},"timestamp":1768459770926,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":90},"timestamp":1768459770964,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":91},"timestamp":1768459771447,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":92},"timestamp":1768459771463,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":93},"timestamp":1768459771472,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":94},"timestamp":1768459771501,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":95},"timestamp":1768459771503,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":96},"timestamp":1768459772352,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":97},"timestamp":1768459774331,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":98},"timestamp":1768459774528,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":99},"timestamp":1768459774540,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":100},"timestamp":1768459774573,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":101},"timestamp":1768459774601,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":102},"timestamp":1768459774633,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":103},"timestamp":1768459774642,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":104},"timestamp":1768459774682,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":105},"timestamp":1768459774690,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":106},"timestamp":1768459774707,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":107},"timestamp":1768459774720,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":108},"timestamp":1768459774733,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":109},"timestamp":1768459774749,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":110},"timestamp":1768459774782,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":111},"timestamp":1768459774805,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":112},"timestamp":1768459774814,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":113},"timestamp":1768459774825,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":114},"timestamp":1768459774881,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":115},"timestamp":1768459774914,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":116},"timestamp":1768459774923,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":117},"timestamp":1768459774945,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":118},"timestamp":1768459774965,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":119},"timestamp":1768459775017,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":120},"timestamp":1768459775060,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":121},"timestamp":1768459775064,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":122},"timestamp":1768459775074,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":123},"timestamp":1768459775080,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":124},"timestamp":1768459775082,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":125},"timestamp":1768459775095,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":126},"timestamp":1768459775118,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":127},"timestamp":1768459775137,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":128},"timestamp":1768459775151,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":129},"timestamp":1768459775161,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":130},"timestamp":1768459775167,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":131},"timestamp":1768459775184,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":132},"timestamp":1768459775249,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":133},"timestamp":1768459775276,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":134},"timestamp":1768459775284,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":135},"timestamp":1768459775345,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":136},"timestamp":1768459775434,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":137},"timestamp":1768459775435,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":138},"timestamp":1768459775447,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":139},"timestamp":1768459775457,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":140},"timestamp":1768459775479,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":141},"timestamp":1768459775488,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":142},"timestamp":1768459775493,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":143},"timestamp":1768459775541,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":144},"timestamp":1768459775545,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":145},"timestamp":1768459775578,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":146},"timestamp":1768459775589,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":147},"timestamp":1768459775594,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":148},"timestamp":1768459775617,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":149},"timestamp":1768459775655,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":150},"timestamp":1768459775682,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":151},"timestamp":1768459775700,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":152},"timestamp":1768459775724,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":153},"timestamp":1768459775745,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":154},"timestamp":1768459775789,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":155},"timestamp":1768459775853,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":156},"timestamp":1768459776021,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":157},"timestamp":1768459776031,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":158},"timestamp":1768459776054,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":159},"timestamp":1768459776185,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":160},"timestamp":1768459776229,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":161},"timestamp":1768459776322,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":162},"timestamp":1768459776361,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":163},"timestamp":1768459776373,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":164},"timestamp":1768459776380,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":165},"timestamp":1768459776392,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":166},"timestamp":1768459776398,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":167},"timestamp":1768459776406,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":168},"timestamp":1768459776414,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":169},"timestamp":1768459776424,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":170},"timestamp":1768459776430,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":171},"timestamp":1768459776720,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":172},"timestamp":1768459776732,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":173},"timestamp":1768459776756,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":174},"timestamp":1768459776763,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":175},"timestamp":1768459776771,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":176},"timestamp":1768459776779,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":177},"timestamp":1768459776788,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":178},"timestamp":1768459776797,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":179},"timestamp":1768459776805,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":180},"timestamp":1768459776813,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":181},"timestamp":1768459776821,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":182},"timestamp":1768459776829,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":183},"timestamp":1768459776838,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":184},"timestamp":1768459776847,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":185},"timestamp":1768459776863,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":186},"timestamp":1768459776871,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":187},"timestamp":1768459776879,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":188},"timestamp":1768459776888,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":189},"timestamp":1768459776913,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":190},"timestamp":1768459776977,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":191},"timestamp":1768459777201,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":192},"timestamp":1768459778393,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":193},"timestamp":1768459778567,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":194},"timestamp":1768459778575,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":195},"timestamp":1768459778585,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":196},"timestamp":1768459778599,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":197},"timestamp":1768459778602,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":198},"timestamp":1768459778610,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":199},"timestamp":1768459778622,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":200},"timestamp":1768459778638,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":201},"timestamp":1768459778655,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":202},"timestamp":1768459778664,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":203},"timestamp":1768459778669,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":204},"timestamp":1768459778679,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":205},"timestamp":1768459778686,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":206},"timestamp":1768459778694,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":207},"timestamp":1768459778710,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":208},"timestamp":1768459778717,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":209},"timestamp":1768459778731,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":210},"timestamp":1768459778761,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":211},"timestamp":1768459778768,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":212},"timestamp":1768459778795,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":213},"timestamp":1768459778804,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":214},"timestamp":1768459778818,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":215},"timestamp":1768459778835,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":216},"timestamp":1768459778858,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":217},"timestamp":1768459778874,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":218},"timestamp":1768459778885,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":219},"timestamp":1768459778900,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":220},"timestamp":1768459778916,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":221},"timestamp":1768459778927,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":222},"timestamp":1768459778944,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":223},"timestamp":1768459778952,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":224},"timestamp":1768459778959,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":225},"timestamp":1768459778975,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":226},"timestamp":1768459778984,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":227},"timestamp":1768459778992,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":228},"timestamp":1768459779000,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":229},"timestamp":1768459779010,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":230},"timestamp":1768459779017,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":231},"timestamp":1768459779025,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":232},"timestamp":1768459779034,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":233},"timestamp":1768459779044,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":234},"timestamp":1768459779054,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":235},"timestamp":1768459779059,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":236},"timestamp":1768459779067,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":237},"timestamp":1768459779075,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":238},"timestamp":1768459779083,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":239},"timestamp":1768459779092,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":240},"timestamp":1768459779100,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":241},"timestamp":1768459779108,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":242},"timestamp":1768459779117,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":243},"timestamp":1768459779125,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":244},"timestamp":1768459779134,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":245},"timestamp":1768459779150,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":246},"timestamp":1768459779300,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":247},"timestamp":1768459779316,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":248},"timestamp":1768459779333,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":249},"timestamp":1768459779341,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":250},"timestamp":1768459779350,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":264},"timestamp":1768459779475,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":251},"timestamp":1768459779360,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":252},"timestamp":1768459779367,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":265},"timestamp":1768459779483,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":254},"timestamp":1768459779384,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":253},"timestamp":1768459779376,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":255},"timestamp":1768459779392,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":257},"timestamp":1768459779408,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":256},"timestamp":1768459779400,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":258},"timestamp":1768459779416,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":259},"timestamp":1768459779425,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":266},"timestamp":1768459779501,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":260},"timestamp":1768459779434,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":261},"timestamp":1768459779441,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":267},"timestamp":1768459779517,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":268},"timestamp":1768459779525,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":263},"timestamp":1768459779458,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":262},"timestamp":1768459779450,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":269},"timestamp":1768459779542,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":270},"timestamp":1768459779550,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":271},"timestamp":1768459779558,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":272},"timestamp":1768459779575,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":273},"timestamp":1768459779592,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":274},"timestamp":1768459779601,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":275},"timestamp":1768459779650,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":276},"timestamp":1768459779683,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":277},"timestamp":1768459779725,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":278},"timestamp":1768459779783,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":279},"timestamp":1768459779825,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":280},"timestamp":1768459780158,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":281},"timestamp":1768459780250,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":282},"timestamp":1768459780258,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":283},"timestamp":1768459780267,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":284},"timestamp":1768459780275,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":285},"timestamp":1768459780283,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":286},"timestamp":1768459780292,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":287},"timestamp":1768459780300,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":288},"timestamp":1768459780317,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":289},"timestamp":1768459780592,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":290},"timestamp":1768459780650,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":291},"timestamp":1768459780675,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":292},"timestamp":1768459780692,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":293},"timestamp":1768459780700,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":294},"timestamp":1768459780709,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":295},"timestamp":1768459780716,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":296},"timestamp":1768459780725,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":297},"timestamp":1768459780733,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":298},"timestamp":1768459780750,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":299},"timestamp":1768459780752,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":300},"timestamp":1768459784742,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768459786388,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":301},"timestamp":1768459786389,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768459786398,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768459786398,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RETRY_CLICK","message":"Retry button clicked","data":{},"timestamp":1768459799044,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":302},"timestamp":1768459799050,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":303},"timestamp":1768459799071,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768459799081,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768459799081,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768459799063,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768459799064,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768459829074,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":304},"timestamp":1768459829082,"sessionId":"debug-session","runId":"post-fix","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768459829107,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768459829108,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768459956920,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768459956942,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768459968716,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768459968766,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768460052064,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768460052160,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768460052165,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768460052180,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460052181,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768460052181,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768460052182,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460052193,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460052194,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768460052194,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768460052340,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768460053284,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768460053299,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768460053589,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":[]},"timestamp":1768460055964,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9,"stateChanges":[]},"timestamp":1768460055992,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768460056789,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11,"stateChanges":[]},"timestamp":1768460069416,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12,"stateChanges":[]},"timestamp":1768460069575,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":13,"stateChanges":[]},"timestamp":1768460069593,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":14,"stateChanges":[]},"timestamp":1768460069603,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":15,"stateChanges":[]},"timestamp":1768460069624,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":16,"stateChanges":[]},"timestamp":1768460069643,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":17,"stateChanges":[]},"timestamp":1768460069658,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":18,"stateChanges":[]},"timestamp":1768460069674,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":19,"stateChanges":[]},"timestamp":1768460069700,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":20,"stateChanges":[]},"timestamp":1768460069705,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":21,"stateChanges":[]},"timestamp":1768460069708,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":22,"stateChanges":[]},"timestamp":1768460069726,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":23,"stateChanges":[]},"timestamp":1768460069729,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":24,"stateChanges":[]},"timestamp":1768460069740,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":25,"stateChanges":[]},"timestamp":1768460069765,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":26,"stateChanges":[]},"timestamp":1768460069768,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":27,"stateChanges":[]},"timestamp":1768460069789,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":28,"stateChanges":[]},"timestamp":1768460069792,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":29,"stateChanges":[]},"timestamp":1768460069800,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":30,"stateChanges":[]},"timestamp":1768460069807,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":31,"stateChanges":[]},"timestamp":1768460069818,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":32,"stateChanges":[]},"timestamp":1768460069824,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":33,"stateChanges":[]},"timestamp":1768460069833,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":34,"stateChanges":[]},"timestamp":1768460069841,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":35,"stateChanges":[]},"timestamp":1768460069857,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":36,"stateChanges":[]},"timestamp":1768460069884,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":37,"stateChanges":[]},"timestamp":1768460069921,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":38,"stateChanges":[]},"timestamp":1768460069933,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":39,"stateChanges":[]},"timestamp":1768460069940,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":40,"stateChanges":[]},"timestamp":1768460069949,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":41,"stateChanges":[]},"timestamp":1768460069963,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":42,"stateChanges":[]},"timestamp":1768460069973,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":43,"stateChanges":[]},"timestamp":1768460069982,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":44,"stateChanges":[]},"timestamp":1768460069992,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":45,"stateChanges":[]},"timestamp":1768460069999,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":46,"stateChanges":[]},"timestamp":1768460070160,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":47,"stateChanges":[]},"timestamp":1768460070163,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":48,"stateChanges":[]},"timestamp":1768460070170,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":49,"stateChanges":[]},"timestamp":1768460070179,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":50,"stateChanges":[]},"timestamp":1768460070187,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768460082185,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":322,"stateChanges":["ffmpegLoading"]},"timestamp":1768460082187,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460082192,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460082192,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RETRY_CLICK","message":"Retry button clicked","data":{},"timestamp":1768460091761,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768460091766,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460091765,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":325,"stateChanges":["ffmpegLoading"]},"timestamp":1768460091768,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460091771,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460091772,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768460121772,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":326,"stateChanges":["ffmpegLoading"]},"timestamp":1768460121775,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460121792,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460121793,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768460224068,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768460224094,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768460224100,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768460224111,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460224112,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768460224112,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768460224113,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460224123,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460224123,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768460224123,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768460224190,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768460225202,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768460225213,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768460225944,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768460228536,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"6f8079e5-f345-4592-a6b6-fb12659a2045","contentTitle":"instagram reel"},"timestamp":1768460235565,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"6f8079e5-f345-4592-a6b6-fb12659a2045","url":"http://localhost:3001/api/content/file/videos%2F1768410792077_instagram_reel.webm","hasUrl":true,"urlType":"string"},"timestamp":1768460235596,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768460235601,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768460235609,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460235610,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768460235610,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768460235611,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460235613,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460235613,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768460235619,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768460235755,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768460236652,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768460236656,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768460237048,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768460238403,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9,"stateChanges":[]},"timestamp":1768460239103,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10,"stateChanges":[]},"timestamp":1768460242400,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11,"stateChanges":[]},"timestamp":1768460242429,"sessionId":"debug-session","runId":"post-fix-3","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768460254116,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12,"stateChanges":[]},"timestamp":1768460255872,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768460255876,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460255887,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460255887,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":13,"stateChanges":["videoLoaded","duration","currentTime"]},"timestamp":1768460255907,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":14,"stateChanges":[]},"timestamp":1768460255922,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":15,"stateChanges":[]},"timestamp":1768460256112,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":16,"stateChanges":["videoLoaded","duration"]},"timestamp":1768460257019,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":17,"stateChanges":[]},"timestamp":1768460257027,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":18,"stateChanges":["currentTime"]},"timestamp":1768460257351,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":19,"stateChanges":[]},"timestamp":1768460260815,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768460260823,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460260833,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460260833,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":20,"stateChanges":["videoLoaded","duration","currentTime"]},"timestamp":1768460260852,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":21,"stateChanges":[]},"timestamp":1768460260868,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":22,"stateChanges":[]},"timestamp":1768460261000,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":23,"stateChanges":["videoLoaded","duration"]},"timestamp":1768460261883,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":24,"stateChanges":[]},"timestamp":1768460261890,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":25,"stateChanges":["currentTime"]},"timestamp":1768460262204,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768460265613,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":26,"stateChanges":["ffmpegLoading"]},"timestamp":1768460265615,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460265626,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460265627,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768460298723,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768460298752,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768460298757,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768460298766,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460298767,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768460298767,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768460298768,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460298777,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768460298777,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768460298777,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768460298946,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768460299791,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768460299798,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768460300169,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768460302922,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9,"stateChanges":[]},"timestamp":1768460305095,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10,"stateChanges":[]},"timestamp":1768460305126,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11,"stateChanges":[]},"timestamp":1768460312054,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768460328773,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460328808,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768460328809,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12,"stateChanges":["ffmpegLoading"]},"timestamp":1768460328786,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768480230658,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768480230688,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768480230693,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768480230705,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480230706,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768480230707,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768480230708,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480230727,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480230727,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768480230728,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768480230836,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768480231753,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768480231762,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768480232080,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768480235795,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9,"stateChanges":[]},"timestamp":1768480240763,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10,"stateChanges":[]},"timestamp":1768480240776,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768480260709,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11,"stateChanges":["ffmpegLoading"]},"timestamp":1768480260712,"sessionId":"debug-session","runId":"post-fix-4","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480260727,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480260727,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12,"stateChanges":[]},"timestamp":1768480392619,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768480392649,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480392660,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480392661,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":13,"stateChanges":["videoLoaded","duration","currentTime"]},"timestamp":1768480392665,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":14,"stateChanges":[]},"timestamp":1768480392686,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":15,"stateChanges":[]},"timestamp":1768480392748,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":16,"stateChanges":["videoLoaded","duration"]},"timestamp":1768480397668,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":17,"stateChanges":[]},"timestamp":1768480397683,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":18,"stateChanges":["currentTime"]},"timestamp":1768480397862,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":19,"stateChanges":[]},"timestamp":1768480403612,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768480403627,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480403631,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480403632,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":20,"stateChanges":["videoLoaded","duration","currentTime"]},"timestamp":1768480403633,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":21,"stateChanges":[]},"timestamp":1768480403641,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":22,"stateChanges":[]},"timestamp":1768480403700,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":23,"stateChanges":["videoLoaded","duration"]},"timestamp":1768480408674,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":24,"stateChanges":[]},"timestamp":1768480408699,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":25,"stateChanges":["currentTime"]},"timestamp":1768480408870,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768480425133,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768480425170,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768480425176,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768480425185,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480425186,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768480425187,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768480425188,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480425200,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480425200,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768480425201,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768480425352,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768480426215,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768480426220,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768480426477,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768480428505,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768480434046,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768480434086,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768480434090,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768480434098,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480434100,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768480434100,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768480434101,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480434108,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480434109,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768480434110,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768480434268,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768480435122,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768480435126,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768480435481,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768480439146,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768480464104,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9,"stateChanges":["ffmpegLoading"]},"timestamp":1768480464107,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480464131,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480464132,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"Dashboard.tsx:102","message":"handleEditVideo called","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","contentTitle":"sdsddsds"},"timestamp":1768480548749,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"Dashboard.tsx:105","message":"Video URL API response received","data":{"contentId":"72a78b09-d69c-48b9-9d55-510f0aacccfb","url":"http://localhost:3001/api/content/file/videos%2F1768414937896_sdsddsds.webm","hasUrl":true,"urlType":"string"},"timestamp":1768480548790,"sessionId":"debug-session","runId":"run1","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":1,"stateChanges":["thumbnailsLoading","videoLoaded","duration","currentTime","ffmpegLoading","thumbnails"]},"timestamp":1768480548793,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:BODY_SCROLL","message":"Body scroll lock applied","data":{"originalOverflow":"visible"},"timestamp":1768480548802,"sessionId":"debug-session","hypothesisId":"D"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480548804,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768480548804,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":2,"stateChanges":["ffmpegLoading"]},"timestamp":1768480548805,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480548816,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480548817,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":3,"stateChanges":[]},"timestamp":1768480548817,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":4,"stateChanges":[]},"timestamp":1768480548932,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":5,"stateChanges":["videoLoaded","duration"]},"timestamp":1768480549842,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":6,"stateChanges":["thumbnailsLoading"]},"timestamp":1768480549845,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":7,"stateChanges":["currentTime"]},"timestamp":1768480550186,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":8,"stateChanges":[]},"timestamp":1768480552132,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":9,"stateChanges":[]},"timestamp":1768480552153,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":10,"stateChanges":["thumbnailsLoading","thumbnails"]},"timestamp":1768480553895,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":11,"stateChanges":[]},"timestamp":1768480570811,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768480578807,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":12,"stateChanges":["ffmpegLoading"]},"timestamp":1768480578807,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480578810,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480578811,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":13,"stateChanges":[]},"timestamp":1768480645953,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480645960,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":true},"timestamp":1768480645961,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":14,"stateChanges":["videoLoaded","duration","currentTime"]},"timestamp":1768480645975,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":15,"stateChanges":[]},"timestamp":1768480645993,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":16,"stateChanges":[]},"timestamp":1768480646204,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":17,"stateChanges":["videoLoaded","duration"]},"timestamp":1768480647050,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":18,"stateChanges":[]},"timestamp":1768480647060,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:RENDER","message":"Component render","data":{"renderCount":19,"stateChanges":["currentTime"]},"timestamp":1768480647297,"sessionId":"debug-session","runId":"post-fix-5","hypothesisId":"C"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":false,"ffmpegLoading":false,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480663553,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_EFFECT","message":"FFmpeg useEffect triggered","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480663585,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_START","message":"FFmpeg load starting","data":{},"timestamp":1768480663553,"sessionId":"debug-session","hypothesisId":"A"}
+{"location":"VideoEditorModal.tsx:FFMPEG_SKIP","message":"FFmpeg load skipped","data":{"hasRef":true,"ffmpegLoading":true,"ffmpegLoaded":false,"ffmpegError":false},"timestamp":1768480663587,"sessionId":"debug-session","hypothesisId":"E"}
+{"location":"VideoEditorModal.tsx:FFMPEG_ERROR","message":"FFmpeg load failed","data":{"error":"Error: FFmpeg load timeout"},"timestamp":1768480693562,"sessionId":"debug-session","hypothesisId":"A"}

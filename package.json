@@ -1,0 +1,17 @@
+{
+  "name": "viewpulse",
+  "version": "1.0.0",
+  "description": "Loom-like video and document sharing platform with engagement tracking",
+  "scripts": {
+    "test": "npm run test --workspaces",
+    "test:backend": "cd backend && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "test:e2e": "cd e2e && npx playwright test",
+    "lint": "npm run lint --workspaces",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd ../e2e && npm install"
+  },
+  "workspaces": [
+    "backend",
+    "frontend"
+  ]
+}

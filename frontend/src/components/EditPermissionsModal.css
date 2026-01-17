@@ -1,0 +1,212 @@
+/* Edit Permissions Modal */
+.edit-permissions-modal {
+  max-width: 600px;
+  width: 100%;
+}
+
+.edit-permissions-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+}
+
+.edit-permissions-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit-permissions-form .form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.edit-permissions-form .form-group input[type="text"],
+.edit-permissions-form .form-group input[type="password"] {
+  padding: 12px 16px;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 14px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: all 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.edit-permissions-form .form-group input[type="text"]:focus,
+.edit-permissions-form .form-group input[type="password"]:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+[data-theme="dark"] .edit-permissions-form .form-group input[type="text"]:focus,
+[data-theme="dark"] .edit-permissions-form .form-group input[type="password"]:focus {
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.form-hint {
+  font-size: var(--text-xs);
+  color: var(--text-tertiary);
+  margin-top: var(--space-1);
+  margin-bottom: 0;
+}
+
+/* Privacy Options */
+.privacy-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.privacy-option {
+  display: block;
+  cursor: pointer;
+}
+
+.privacy-option input[type="radio"] {
+  display: none;
+}
+
+.privacy-option-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--bg-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.privacy-option:hover .privacy-option-content {
+  border-color: var(--border-hover);
+  background: var(--bg-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px var(--shadow-color);
+}
+
+.privacy-option.selected .privacy-option-content {
+  border-color: var(--color-primary);
+  background: rgba(99, 102, 241, 0.1);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+[data-theme="dark"] .privacy-option.selected .privacy-option-content {
+  background: rgba(99, 102, 241, 0.2);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+.privacy-icon {
+  font-size: 24px;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-primary);
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+}
+
+.privacy-option.selected .privacy-icon {
+  background: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+  transform: scale(1.05);
+}
+
+.privacy-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.privacy-text strong {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.privacy-text span {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+
+.privacy-option.selected .privacy-text strong {
+  color: var(--color-primary);
+}
+
+.privacy-option.selected .privacy-text span {
+  color: var(--color-primary);
+  opacity: 0.9;
+}
+
+.required {
+  color: var(--color-error);
+  margin-left: 2px;
+}
+
+/* Modal Actions */
+.edit-permissions-modal .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 20px 24px;
+  border-top: 1px solid var(--border-color);
+  margin-top: 8px;
+  background: var(--bg-secondary);
+  border-radius: 0 0 16px 16px;
+}
+
+.edit-permissions-modal .secondary-button {
+  padding: 12px 24px;
+  background: var(--bg-primary);
+  color: var(--text-secondary);
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.edit-permissions-modal .secondary-button:hover:not(:disabled) {
+  background: var(--bg-hover);
+  border-color: var(--border-hover);
+  color: var(--text-primary);
+}
+
+.edit-permissions-modal .primary-button {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, var(--color-primary) 0%, #8b5cf6 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.3);
+}
+
+.edit-permissions-modal .primary-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+.edit-permissions-modal .primary-button:disabled,
+.edit-permissions-modal .secondary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
